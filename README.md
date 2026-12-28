@@ -3,7 +3,7 @@
   <h1>CART Paper</h1>
   <p><b>A social reading and writing platform with line-anchored discussions.</b><br/>Write multi-page books in a rich editor, publish or privately share them, and start a threaded discussion anchored to exactly the passage you selected.</p>
   <p>
-    <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
+    <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
     <img alt="React" src="https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black">
     <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
     <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white">
@@ -374,8 +374,8 @@ cracked-password list are refused. The strength meter never blocks — only thos
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
-software, including commercially, as long as the copyright notice and license are included.
+Released under the [GNU General Public License v3.0](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
+software, including commercially, as long as any version you distribute is also licensed under the GPLv3 and comes with its source code.
 
 ## Author
 
